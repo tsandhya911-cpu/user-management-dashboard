@@ -24,6 +24,3 @@ app.listen(process.env.PORT, () => {
 
 
 
-//tsandhya911_db_user
-//Xam5b51jcZ5Ibith
-//mongodb+srv://tsandhya911_db_user:Xam5b51jcZ5Ibith@cluster0.gki3xjv.mongodb.net/?appName=Cluster0
